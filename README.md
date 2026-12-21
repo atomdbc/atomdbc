@@ -1,6 +1,6 @@
 # Samuel Lemikan
 
-AI engineer in Abuja. I build AI agents that run in production: the tool calling and MCP layers they use, the checks that stop bad output before it ships, and the Python backends, queues and workers underneath.
+AI engineer. I build AI agents that run in production: the tool calling and MCP layers they use, the checks that stop bad output before it ships, and the Python backends, queues and workers underneath.
 
 ## Work
 
